@@ -3,73 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Northbridge Tech Consulting | IT Strategy, Cloud & Security</title>
-<meta name="description" content="Independent IT technology consulting: cloud, cybersecurity, infrastructure and digital transformation for growing businesses.">
-<meta name="theme-color" content="#0b1220">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M9 22V10l14 12V10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>Northbridge Tech Consulting | IT Strategy, ERP, Cloud & Security</title>
+<meta name="description" content="Independent IT technology consulting: SAP, Oracle, cloud, cybersecurity and infrastructure advisory for growing businesses.">
+<meta name="theme-color" content="#0b2545">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b2545'/%3E%3Cpath d='M9 22V10l14 12V10' stroke='%23c9a45c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#0b1220; --bg2:#111a2e; --card:#14203a; --line:#233255;
-  --text:#e8edf8; --muted:#9fb0d0; --accent:#3b82f6; --accent2:#22d3ee;
-  --radius:14px; --max:1080px;
-}
-@media (prefers-color-scheme: light){
-  :root{--bg:#f7f9fc; --bg2:#ffffff; --card:#ffffff; --line:#dde5f2; --text:#0f1a30; --muted:#51607f; --accent:#2563eb; --accent2:#0891b2}
+  --navy:#0b2545; --navy2:#13315c; --gold:#b8914a; --ink:#1b2430; --muted:#5a6578;
+  --bg:#ffffff; --soft:#f4f6f9; --line:#d9dee7; --max:1080px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 85%,transparent);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
-nav ul{display:flex;gap:26px;list-style:none;font-size:.95rem;color:var(--muted)}
-nav a:hover{color:var(--text)}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;border:1px solid transparent;transition:.2s}
-.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--accent)}
-.btn.ghost{border-color:var(--line);color:var(--text)}
-.btn.ghost:hover{border-color:var(--accent)}
-.hero{padding:96px 0 80px;background:radial-gradient(900px 400px at 80% -10%,color-mix(in srgb,var(--accent) 28%,transparent),transparent),radial-gradient(700px 300px at 0% 0%,color-mix(in srgb,var(--accent2) 14%,transparent),transparent)}
-.eyebrow{display:inline-block;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent2);font-weight:700;margin-bottom:16px}
-h1{font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.08;letter-spacing:-.03em;max-width:15em}
-h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{margin-top:20px;font-size:1.15rem;color:var(--muted);max-width:40em}
-.cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:56px}
-.stat{padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2)}
-.stat b{display:block;font-size:1.7rem;letter-spacing:-.02em}
-.stat small{color:var(--muted)}
-section{padding:84px 0}
-section.alt{background:var(--bg2);border-block:1px solid var(--line)}
-h2{font-size:clamp(1.7rem,3.5vw,2.4rem);letter-spacing:-.02em;line-height:1.15}
-.sub{color:var(--muted);margin-top:10px;max-width:40em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.2s}
-.card:hover{border-color:var(--accent);transform:translateY(-3px)}
-.ico{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent2);margin-bottom:16px;font-size:1.3rem}
-.card h3{font-size:1.15rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.97rem}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:40px}
-.step{position:relative;padding:24px;border-left:2px solid var(--line)}
-.step::before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--accent2);font-size:.9rem;letter-spacing:.1em}
-.step h3{margin:6px 0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.2rem;color:var(--navy);display:flex;align-items:center;gap:12px}
+.logo i{width:26px;height:26px;background:var(--navy);display:inline-block;border-bottom:3px solid var(--gold)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:.9rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+nav a:hover{color:var(--navy)}
+.btn{display:inline-block;padding:12px 26px;font-weight:600;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--navy);border-radius:2px;transition:.2s;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.primary:hover{background:var(--navy2)}
+.btn.ghost{color:var(--navy);background:transparent}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.light{border-color:#fff;color:#fff}
+.btn.light:hover{background:#fff;color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:104px 0 88px;border-bottom:4px solid var(--gold)}
+.eyebrow{display:inline-block;font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);font-weight:700;margin-bottom:20px}
+.hero h1{color:#fff;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.15;max-width:16em}
+.lead{margin-top:22px;font-size:1.1rem;color:#c9d3e3;max-width:40em}
+.cta{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:64px;border-top:1px solid #2c4a77}
+.stat{padding:22px 24px 0 0}
+.stat b{display:block;font-family:Georgia,serif;font-size:1.35rem;color:#fff}
+.stat small{color:#9fb0cc}
+section{padding:88px 0}
+section.alt{background:var(--soft);border-block:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);line-height:1.2}
+h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);margin-top:16px}
+.sub{color:var(--muted);margin-top:18px;max-width:42em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;margin-top:44px;border:1px solid var(--line);background:#fff}
+.card{padding:30px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.card .n{font-family:Georgia,serif;color:var(--gold);font-size:.95rem;font-weight:700;letter-spacing:.1em}
+.card h3{font-size:1.15rem;margin:8px 0 10px}
+.card p{color:var(--muted);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;margin-top:44px}
+.step{border-top:3px solid var(--navy);padding-top:18px;counter-increment:s}
+.step span{font-family:Georgia,serif;color:var(--gold);font-weight:700;font-size:.95rem;letter-spacing:.1em}
+.step h3{margin:6px 0 8px;font-size:1.15rem}
 .step p{color:var(--muted);font-size:.95rem}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
-.tags span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--muted);background:var(--bg2)}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.contact ul{list-style:none;margin-top:24px;display:grid;gap:12px;color:var(--muted)}
-.contact ul b{color:var(--text)}
-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
-label{font-size:.85rem;color:var(--muted);display:grid;gap:6px}
-input,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%}
-input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.steps{counter-reset:s}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:40px}
+.tech h3{font-size:1rem;text-transform:uppercase;letter-spacing:.1em;font-family:Helvetica,Arial,sans-serif;color:var(--gold);padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.tech ul{list-style:none;color:var(--ink);font-size:.97rem}
+.tech li{padding:5px 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact ul{list-style:none;margin-top:28px;display:grid;gap:12px;color:var(--muted)}
+.contact ul b{color:var(--navy)}
+.contact a{border-bottom:1px solid var(--gold)}
+form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:30px}
+label{font-size:.78rem;color:var(--muted);display:grid;gap:6px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+input,textarea{font:inherit;font-size:1rem;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:2px;padding:11px 13px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
 textarea{min-height:120px;resize:vertical}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-@media(max-width:760px){nav ul{display:none}.contact{grid-template-columns:1fr}.hero{padding:64px 0 56px}section{padding:60px 0}}
+footer{background:var(--navy);color:#9fb0cc;padding:34px 0;font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer p.note{width:100%;border-top:1px solid #2c4a77;padding-top:16px;font-size:.78rem}
+@media(max-width:760px){nav ul{display:none}.contact{grid-template-columns:1fr;gap:36px}.hero{padding:68px 0 56px}section{padding:60px 0}.nav .btn{padding:10px 16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -81,7 +84,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <nav aria-label="Main"><ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#approach">Approach</a></li>
-      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#expertise">Platforms</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <a class="btn primary" href="#contact">Book a call</a>
@@ -92,56 +95,59 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="hero">
     <div class="wrap">
       <span class="eyebrow">IT Technology Consulting</span>
-      <h1>Technology decisions that <span>move your business forward.</span></h1>
-      <p class="lead">Independent, vendor-neutral advice on cloud, security and infrastructure. We help growing organisations cut risk, reduce cost and ship with confidence.</p>
+      <h1>Considered technology advice for enterprise organisations.</h1>
+      <p class="lead">Independent, vendor-neutral guidance across ERP, cloud and security. We help organisations make sound technology decisions, reduce risk and deliver with confidence.</p>
       <div class="cta">
-        <a class="btn primary" href="#contact">Get a free consultation</a>
-        <a class="btn ghost" href="#services">Explore services</a>
+        <a class="btn light" href="#contact">Request a consultation</a>
+        <a class="btn light" href="#services">Our services</a>
       </div>
       <div class="stats">
         <div class="stat"><b>Independent</b><small>Vendor-neutral advice</small></div>
         <div class="stat"><b>Fixed scope</b><small>Clear quotes, no surprises</small></div>
-        <div class="stat"><b>Free</b><small>Intro consultation</small></div>
-        <div class="stat"><b>24h</b><small>Response to enquiries</small></div>
+        <div class="stat"><b>Complimentary</b><small>Introductory consultation</small></div>
+        <div class="stat"><b>24 hours</b><small>Response to enquiries</small></div>
       </div>
     </div>
   </div>
 
   <section id="services">
     <div class="wrap">
-      <h2>What we do</h2>
-      <p class="sub">Practical consulting across the full technology stack, from strategy through hands-on delivery.</p>
+      <h2>Services</h2>
+      <p class="sub">Practical advisory and delivery support across the technology stack, from strategy through implementation.</p>
       <div class="grid">
-        <article class="card"><div class="ico">☁</div><h3>Cloud & Migration</h3><p>Architecture, migration planning and cost optimisation across AWS, Azure, GCP and Cloudflare.</p></article>
-        <article class="card"><div class="ico">🛡</div><h3>Cybersecurity & Compliance</h3><p>Risk assessments, Zero Trust design, and readiness for ISO 27001, SOC 2 and Cyber Essentials.</p></article>
-        <article class="card"><div class="ico">⚙</div><h3>DevOps & Automation</h3><p>CI/CD pipelines, infrastructure as code and observability that make releases fast and safe.</p></article>
-        <article class="card"><div class="ico">🧭</div><h3>IT Strategy & Roadmaps</h3><p>Align technology investment with business goals through clear roadmaps and fractional CTO support.</p></article>
-        <article class="card"><div class="ico">🖧</div><h3>Infrastructure & Networks</h3><p>Design and review of networks, identity, endpoints and hybrid environments built for resilience.</p></article>
-        <article class="card"><div class="ico">📊</div><h3>Data & AI Enablement</h3><p>Pragmatic data platforms and AI adoption, with governance and measurable outcomes from day one.</p></article>
+        <article class="card"><div class="n">01</div><h3>SAP Advisory</h3><p>S/4HANA readiness and roadmap planning, system landscape review, integration design and SAP BTP guidance.</p></article>
+        <article class="card"><div class="n">02</div><h3>Oracle Advisory</h3><p>Oracle Database, Oracle Cloud Infrastructure (OCI) and Oracle applications: architecture, licensing review and migration planning.</p></article>
+        <article class="card"><div class="n">03</div><h3>Cloud &amp; Migration</h3><p>Architecture, migration planning and cost optimisation across AWS, Azure, Google Cloud and Cloudflare.</p></article>
+        <article class="card"><div class="n">04</div><h3>Cybersecurity &amp; Compliance</h3><p>Risk assessments, Zero Trust design and readiness for ISO 27001, SOC 2 and Cyber Essentials.</p></article>
+        <article class="card"><div class="n">05</div><h3>IT Strategy &amp; Roadmaps</h3><p>Align technology investment with business objectives through clear roadmaps and fractional CTO support.</p></article>
+        <article class="card"><div class="n">06</div><h3>Infrastructure &amp; Networks</h3><p>Design and review of networks, identity, endpoints and hybrid environments built for resilience.</p></article>
+        <article class="card"><div class="n">07</div><h3>DevOps &amp; Automation</h3><p>CI/CD pipelines, infrastructure as code and observability that make releases dependable.</p></article>
+        <article class="card"><div class="n">08</div><h3>Data &amp; AI Enablement</h3><p>Pragmatic data platforms and AI adoption, with governance and measurable outcomes from the outset.</p></article>
       </div>
     </div>
   </section>
 
   <section id="approach" class="alt">
     <div class="wrap">
-      <h2>How we work</h2>
-      <p class="sub">A simple, transparent process with no lock-in and no jargon.</p>
+      <h2>Our approach</h2>
+      <p class="sub">A structured, transparent process with no vendor lock-in.</p>
       <div class="steps">
-        <div class="step"><h3>Discover</h3><p>We learn your goals, constraints and current environment.</p></div>
-        <div class="step"><h3>Assess</h3><p>Independent review of risks, gaps and quick wins.</p></div>
-        <div class="step"><h3>Plan</h3><p>A prioritised roadmap with costs, timelines and owners.</p></div>
-        <div class="step"><h3>Deliver</h3><p>Hands-on implementation and knowledge transfer to your team.</p></div>
+        <div class="step"><span>STEP 1</span><h3>Discover</h3><p>We establish your objectives, constraints and current environment.</p></div>
+        <div class="step"><span>STEP 2</span><h3>Assess</h3><p>An independent review of risks, gaps and near-term opportunities.</p></div>
+        <div class="step"><span>STEP 3</span><h3>Plan</h3><p>A prioritised roadmap with costs, timelines and clear ownership.</p></div>
+        <div class="step"><span>STEP 4</span><h3>Deliver</h3><p>Hands-on support through implementation, with knowledge transfer to your team.</p></div>
       </div>
     </div>
   </section>
 
   <section id="expertise">
     <div class="wrap">
-      <h2>Technologies we work with</h2>
-      <div class="tags">
-        <span>AWS</span><span>Microsoft Azure</span><span>Google Cloud</span><span>Cloudflare</span>
-        <span>Microsoft 365</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span>
-        <span>Okta / Entra ID</span><span>Linux</span><span>Python</span><span>Zero Trust</span>
+      <h2>Platforms &amp; technologies</h2>
+      <div class="tech">
+        <div><h3>Enterprise applications</h3><ul><li>SAP S/4HANA</li><li>SAP Business Technology Platform</li><li>Oracle Fusion Cloud applications</li><li>Oracle E-Business Suite</li></ul></div>
+        <div><h3>Data &amp; databases</h3><ul><li>Oracle Database</li><li>SAP HANA</li><li>PostgreSQL</li><li>Python</li></ul></div>
+        <div><h3>Cloud</h3><ul><li>Oracle Cloud Infrastructure</li><li>AWS</li><li>Microsoft Azure</li><li>Google Cloud</li><li>Cloudflare</li></ul></div>
+        <div><h3>Security &amp; operations</h3><ul><li>Microsoft 365</li><li>Okta / Entra ID</li><li>Kubernetes &amp; Terraform</li><li>GitHub Actions</li><li>Linux</li></ul></div>
       </div>
     </div>
   </section>
@@ -149,15 +155,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <section id="contact" class="alt">
     <div class="wrap contact">
       <div>
-        <h2>Let's talk</h2>
-        <p class="sub">Tell us what you're working on. We'll reply within one business day with next steps. No obligation.</p>
+        <h2>Contact us</h2>
+        <p class="sub">Tell us what you are working on. We will reply within one business day with proposed next steps. No obligation.</p>
         <ul>
           <li><b>Email:</b> <a href="mailto:hello@example.com">hello@example.com</a></li>
-          <li><b>Location:</b> London, UK · Working remotely worldwide</li>
-          <li><b>Hours:</b> Mon–Fri, 9:00–17:30 GMT</li>
+          <li><b>Location:</b> London, UK &middot; Working remotely worldwide</li>
+          <li><b>Hours:</b> Monday to Friday, 9:00&ndash;17:30 GMT</li>
         </ul>
       </div>
-      <form id="f" action="mailto:hello@example.com" method="post" enctype="text/plain">
+      <form action="mailto:hello@example.com" method="post" enctype="text/plain">
         <label>Name<input name="name" required autocomplete="name"></label>
         <label>Email<input name="email" type="email" required autocomplete="email"></label>
         <label>How can we help?<textarea name="message" required></textarea></label>
@@ -169,8 +175,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="y">2026</span> Northbridge Tech Consulting. All rights reserved.</span>
-    <span>IT strategy · Cloud · Security</span>
+    <span>&copy; <span id="y">2026</span> Northbridge Tech Consulting. All rights reserved.</span>
+    <span>IT strategy &middot; ERP &middot; Cloud &middot; Security</span>
+    <p class="note">SAP and Oracle are trademarks of their respective owners. Northbridge Tech Consulting is an independent consultancy and is not affiliated with, or endorsed by, SAP or Oracle.</p>
   </div>
 </footer>
 
